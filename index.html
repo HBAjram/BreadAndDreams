@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Bread and Dreams — Free Illustrated Bedtime Tales</title>
+  <meta name="description" content="Ten free illustrated bedtime stories about cooperation, sharing, and solidarity — in English, French, German, and Arabic."/>
+  <style>
+    :root {
+      --bg: #f6f2ea;
+      --card: #ffffff;
+      --ink: #1e1b18;
+      --muted: #5c5349;
+      --accent: #8b2e2e;
+      --accent-hover: #6f2222;
+      --border: #e5ddd0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 980px; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+    header { text-align: center; margin-bottom: 2.5rem; }
+    header h1 { font-size: clamp(2rem, 4vw, 2.9rem); margin: 0 0 0.35rem; color: var(--accent); }
+    header p.sub { font-style: italic; font-size: 1.15rem; color: var(--muted); margin: 0 auto 1.2rem; max-width: 38rem; }
+    .badge {
+      display: inline-block;
+      background: #efe7d8;
+      color: #5a4632;
+      font-size: 0.85rem;
+      letter-spacing: 0.06em;
+      padding: 0.35rem 0.9rem;
+      border-radius: 999px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 1.4rem;
+      margin: 2rem 0 3rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem 1rem 1.25rem;
+      text-align: center;
+      box-shadow: 0 4px 16px rgba(30, 27, 24, 0.06);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card img {
+      width: 100%;
+      border-radius: 8px;
+      display: block;
+      margin-bottom: 0.9rem;
+    }
+    .card h2 { font-size: 1.15rem; margin: 0 0 0.15rem; }
+    .card .lang { font-size: 0.85rem; color: var(--muted); margin: 0 0 0.9rem; font-style: italic; }
+    .btns { display: flex; flex-direction: column; gap: 0.5rem; }
+    .btn {
+      display: block;
+      text-decoration: none;
+      padding: 0.55rem 0.8rem;
+      border-radius: 8px;
+      font-size: 0.92rem;
+      font-weight: bold;
+      transition: background 0.15s ease;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary { background: #f2ece1; color: var(--ink); border: 1px solid var(--border); }
+    .btn-secondary:hover { background: #e8dfd0; }
+    .panel {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.8rem 2rem;
+      margin-bottom: 1.6rem;
+      box-shadow: 0 4px 16px rgba(30, 27, 24, 0.05);
+    }
+    .panel h2 { margin-top: 0; font-size: 1.35rem; color: var(--accent); text-align: center; }
+    .support {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 1.8rem;
+    }
+    .support-text { flex: 1 1 280px; }
+    .support-qr { text-align: center; flex: 0 0 auto; }
+    .support-qr img { width: 150px; height: 150px; display: block; margin: 0 auto 0.5rem; }
+    .coffee-btn {
+      display: inline-block;
+      margin-top: 0.5rem;
+      background: #ffdd00;
+      color: #1a1a1a;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 0.65rem 1.25rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    }
+    .coffee-btn:hover { background: #f5d300; }
+    footer { text-align: center; color: var(--muted); font-size: 0.88rem; margin-top: 2rem; }
+    footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Bread and Dreams</h1>
+      <p class="sub">Ten illustrated bedtime tales with big ideas — about cooperation, sharing, solidarity, and building a fairer world together.</p>
+      <span class="badge">100% Free to Download, Print &amp; Share · Never for Sale</span>
+    </header>
+
+    <section class="grid" aria-label="Free book downloads">
+      <article class="card">
+        <div>
+          <img src="covers/cover-en.jpg" alt="Bread and Dreams English cover"/>
+          <h2>Bread and Dreams</h2>
+          <p class="lang">English · 10 tales</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-en.epub">Download EPUB (E-Reader)</a>
+          <a class="btn btn-secondary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-en-a5.pdf">Download A5 PDF (Print)</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <img src="covers/cover-fr.jpg" alt="Du pain et des rêves French cover"/>
+          <h2>Du pain et des rêves</h2>
+          <p class="lang">Français · 10 histoires</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-fr.epub">Télécharger EPUB</a>
+          <a class="btn btn-secondary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-fr-a5.pdf">Télécharger PDF A5</a>
+        </div>
+      </article>
+
+      <article class="card">
+        <div>
+          <img src="covers/cover-de.jpg" alt="Brot und Träume German cover"/>
+          <h2>Brot und Träume</h2>
+          <p class="lang">Deutsch · 10 Geschichten</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-de.epub">EPUB herunterladen</a>
+          <a class="btn btn-secondary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-de-a5.pdf">A5-PDF herunterladen</a>
+        </div>
+      </article>
+
+      <article class="card" dir="rtl">
+        <div>
+          <img src="covers/cover-ar.jpg" alt="غلاف خبز وأحلام"/>
+          <h2>خبز وأحلام</h2>
+          <p class="lang">العربية · ١٠ قصص</p>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-ar.epub">تحميل EPUB</a>
+          <a class="btn btn-secondary" href="https://github.com/HBAjram/BreadAndDreams/releases/download/v1.0/bread-and-dreams-ar-a5.pdf">تحميل PDF A5</a>
+        </div>
+      </article>
+    </section>
+
+    <section class="panel">
+      <h2>Free to Share — Never for Sale</h2>
+      <p>This book started when a parent went looking for bedtime stories for a three-year-old about cooperation, sharing, and solidarity — and realized almost everything like that was written for much older children. Each tale comes with watercolor illustrations, bedtime discussion questions, and a short note for grown-ups.</p>
+      <p><strong>This book belongs to every child.</strong> You are welcome to download it, print it, read it aloud in classrooms or libraries, and share it freely under <strong>Creative Commons (CC BY-NC-SA 4.0)</strong> — free to copy and share, never for resale or commercial use.</p>
+      <p style="font-size:0.92rem; color:var(--muted);"><em>A note of honesty: these stories, illustrations, and translations were created with the help of AI tools, then shaped and edited for bedtime reading.</em></p>
+    </section>
+
+    <section class="panel">
+      <h2>Support Bread and Dreams</h2>
+      <div class="support">
+        <div class="support-text">
+          <p>If these stories brought a good night’s sleep or a warm conversation to your home — and if you have a little to spare — buying a coffee helps cover the tools behind the project and keeps future stories and translations free for everyone. Always voluntary, never expected.</p>
+          <a class="coffee-btn" href="https://buymeacoffee.com/breadanddreams" target="_blank" rel="noopener">Buy Me a Coffee</a>
+        </div>
+        <div class="support-qr">
+          <a href="https://buymeacoffee.com/breadanddreams" target="_blank" rel="noopener"><img src="bmc_qr.png" alt="Buy Me a Coffee QR code"/></a>
+          <div style="font-size:0.85rem; color:var(--muted);">buymeacoffee.com/breadanddreams</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Bread and Dreams · CC BY-NC-SA 4.0 · <a href="https://github.com/HBAjram/BreadAndDreams/releases">All Releases on GitHub</a></p>
+    </footer>
+  </div>
+</body>
+</html>
